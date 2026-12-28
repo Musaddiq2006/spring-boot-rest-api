@@ -22,7 +22,9 @@ This project is a lightweight RESTful web service built with **Spring Boot** and
 
 User data is stored in an **in-memory `HashMap`**, so there is nothing to install or configure. Clone it, run it, and start sending requests.
 
-https://github.com/user-attachments/assets/8ec59560-ac5b-40be-91f8-16413baf3c7c
+
+https://github.com/user-attachments/assets/1c456017-a71e-41cc-b1be-a548fd6c73f2
+
 
 ## ✨ Features
 
